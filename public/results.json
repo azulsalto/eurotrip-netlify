@@ -29,7 +29,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "SCL-MAD-2027-03-15-2027-03-28",
@@ -60,7 +60,7 @@
       "durationSearch": "Dos semanas",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "GRU-BCN-2027-04-08-2027-04-11",
@@ -91,7 +91,7 @@
       "durationSearch": "Fin de semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "GRU-BCN-2027-04-08-2027-04-15",
@@ -122,7 +122,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GRU-BCN-2027-04-08-2027-04-21",
@@ -153,7 +153,7 @@
       "durationSearch": "Dos semanas",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.934Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GIG-LHR-2027-03-08-2027-03-16",
@@ -184,7 +184,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.935Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GRU-LGW-2027-03-13-2027-03-15",
@@ -215,7 +215,7 @@
       "durationSearch": "Fin de semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "SCL-BCN-2027-04-08-2027-04-11",
@@ -246,7 +246,7 @@
       "durationSearch": "Fin de semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "SCL-BCN-2027-04-08-2027-04-14",
@@ -277,7 +277,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "SCL-BCN-2027-04-08-2027-04-21",
@@ -308,7 +308,7 @@
       "durationSearch": "Dos semanas",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "GRU-OPO-2027-01-28-2027-02-05",
@@ -339,7 +339,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GRU-OPO-2027-01-28-2027-02-10",
@@ -370,7 +370,7 @@
       "durationSearch": "Dos semanas",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.934Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "SCL-LIS-2027-03-15-2027-03-31",
@@ -401,7 +401,7 @@
       "durationSearch": "Dos semanas",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "GRU-MAD-2027-02-18-2027-02-22",
@@ -432,7 +432,7 @@
       "durationSearch": "Fin de semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "GRU-MAD-2027-04-02-2027-04-08",
@@ -463,7 +463,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GRU-MAD-2027-04-02-2027-04-15",
@@ -494,7 +494,7 @@
       "durationSearch": "Dos semanas",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.934Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GRU-OPO-2027-02-18-2027-02-21",
@@ -525,7 +525,7 @@
       "durationSearch": "Fin de semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GRU-LIS-2027-02-18-2027-02-25",
@@ -556,7 +556,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GRU-LIS-2027-02-18-2027-03-03",
@@ -587,7 +587,7 @@
       "durationSearch": "Dos semanas",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.934Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "SCL-LIS-2027-03-04-2027-03-11",
@@ -618,7 +618,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "SCL-VLC-2027-03-15-2027-03-23",
@@ -649,7 +649,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "SCL-VLC-2027-03-15-2027-03-28",
@@ -680,7 +680,7 @@
       "durationSearch": "Dos semanas",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "GRU-MXP-2027-02-18-2027-02-21",
@@ -711,7 +711,7 @@
       "durationSearch": "Fin de semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GRU-LGW-2027-02-18-2027-02-24",
@@ -742,7 +742,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GRU-MXP-2027-03-18-2027-03-24",
@@ -773,7 +773,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GRU-LGW-2027-02-18-2027-03-03",
@@ -804,7 +804,7 @@
       "durationSearch": "Dos semanas",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.934Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GRU-MXP-2027-03-08-2027-03-24",
@@ -835,7 +835,7 @@
       "durationSearch": "Dos semanas",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.934Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "SCL-OPO-2027-03-15-2027-03-31",
@@ -866,7 +866,7 @@
       "durationSearch": "Dos semanas",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "GRU-VCE-2027-03-18-2027-03-22",
@@ -897,7 +897,7 @@
       "durationSearch": "Fin de semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "GRU-VCE-2027-03-13-2027-03-22",
@@ -928,7 +928,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GRU-VCE-2027-03-07-2027-03-22",
@@ -959,7 +959,7 @@
       "durationSearch": "Dos semanas",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.934Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "SCL-OPO-2027-03-04-2027-03-11",
@@ -990,7 +990,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "GRU-SVQ-2027-03-13-2027-03-22",
@@ -1021,7 +1021,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GRU-VLC-2027-03-13-2027-03-22",
@@ -1052,7 +1052,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GRU-SVQ-2027-03-07-2027-03-22",
@@ -1083,7 +1083,7 @@
       "durationSearch": "Dos semanas",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.934Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GRU-VLC-2027-03-07-2027-03-22",
@@ -1114,7 +1114,7 @@
       "durationSearch": "Dos semanas",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.934Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GRU-FCO-2027-03-04-2027-03-07",
@@ -1145,7 +1145,7 @@
       "durationSearch": "Fin de semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "GRU-FCO-2027-03-18-2027-03-24",
@@ -1176,7 +1176,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GRU-FCO-2027-03-08-2027-03-24",
@@ -1207,7 +1207,7 @@
       "durationSearch": "Dos semanas",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.934Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GRU-LIS-2027-04-29-2027-05-03",
@@ -1238,7 +1238,7 @@
       "durationSearch": "Fin de semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "GRU-NAP-2027-02-11-2027-02-24",
@@ -1269,7 +1269,7 @@
       "durationSearch": "Dos semanas",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.934Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GRU-AMS-2027-03-29-2027-04-05",
@@ -1300,7 +1300,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GRU-AMS-2027-03-29-2027-04-13",
@@ -1331,7 +1331,7 @@
       "durationSearch": "Dos semanas",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.934Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GIG-LGW-2027-03-15-2027-03-30",
@@ -1362,7 +1362,7 @@
       "durationSearch": "Dos semanas",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.935Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "SCL-MAD-2027-03-05-2027-03-07",
@@ -1393,7 +1393,7 @@
       "durationSearch": "Fin de semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "GIG-BCN-2027-03-07-2027-03-13",
@@ -1424,7 +1424,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.935Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GIG-BCN-2027-03-07-2027-03-23",
@@ -1455,7 +1455,7 @@
       "durationSearch": "Dos semanas",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.935Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "SCL-VCE-2027-03-15-2027-03-31",
@@ -1486,7 +1486,7 @@
       "durationSearch": "Dos semanas",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "SCL-VCE-2027-03-04-2027-03-11",
@@ -1517,7 +1517,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "SCL-MXP-2027-03-07-2027-03-14",
@@ -1548,7 +1548,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "GRU-ORY-2027-02-18-2027-03-06",
@@ -1579,7 +1579,7 @@
       "durationSearch": "Dos semanas",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.934Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GIG-BCN-2027-03-04-2027-03-07",
@@ -1610,7 +1610,7 @@
       "durationSearch": "Fin de semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.934Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GRU-MAN-2027-02-25-2027-03-03",
@@ -1641,7 +1641,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GIG-LIS-2027-03-12-2027-03-15",
@@ -1672,7 +1672,7 @@
       "durationSearch": "Fin de semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.934Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GIG-LIS-2027-02-22-2027-03-02",
@@ -1703,7 +1703,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.935Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GIG-LIS-2027-02-22-2027-03-08",
@@ -1734,7 +1734,7 @@
       "durationSearch": "Dos semanas",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.935Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "SCL-SVQ-2027-03-15-2027-03-22",
@@ -1765,7 +1765,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "SCL-CDG-2027-03-04-2027-03-07",
@@ -1796,7 +1796,7 @@
       "durationSearch": "Fin de semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.932Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "SCL-CDG-2027-02-22-2027-03-02",
@@ -1827,7 +1827,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "SCL-FCO-2027-03-04-2027-03-11",
@@ -1858,7 +1858,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "SCL-CDG-2027-02-14-2027-03-02",
@@ -1889,7 +1889,7 @@
       "durationSearch": "Dos semanas",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "SCL-FCO-2027-02-22-2027-03-08",
@@ -1920,7 +1920,7 @@
       "durationSearch": "Dos semanas",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "GRU-NAP-2027-02-11-2027-02-20",
@@ -1951,7 +1951,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "SCL-ATH-2027-03-04-2027-03-11",
@@ -1982,7 +1982,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "SCL-MXP-2027-02-22-2027-03-08",
@@ -2013,7 +2013,7 @@
       "durationSearch": "Dos semanas",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "GRU-ORY-2027-03-04-2027-03-08",
@@ -2044,7 +2044,7 @@
       "durationSearch": "Fin de semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "GRU-ZRH-2027-02-19-2027-02-21",
@@ -2075,7 +2075,7 @@
       "durationSearch": "Fin de semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GRU-ZRH-2027-02-12-2027-02-21",
@@ -2106,7 +2106,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GRU-ZRH-2027-02-08-2027-02-21",
@@ -2137,7 +2137,7 @@
       "durationSearch": "Dos semanas",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.934Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GRU-MAN-2027-02-18-2027-03-03",
@@ -2168,7 +2168,7 @@
       "durationSearch": "Dos semanas",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.934Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GRU-SVQ-2027-03-11-2027-03-14",
@@ -2199,7 +2199,7 @@
       "durationSearch": "Fin de semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GRU-VLC-2027-03-04-2027-03-08",
@@ -2230,7 +2230,7 @@
       "durationSearch": "Fin de semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GRU-MUC-2027-03-18-2027-03-22",
@@ -2261,7 +2261,7 @@
       "durationSearch": "Fin de semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GRU-MUC-2027-03-07-2027-03-22",
@@ -2292,7 +2292,7 @@
       "durationSearch": "Dos semanas",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.934Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "SCL-ZRH-2027-03-15-2027-03-31",
@@ -2323,7 +2323,7 @@
       "durationSearch": "Dos semanas",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "SCL-NCE-2027-03-04-2027-03-11",
@@ -2354,7 +2354,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "SCL-NCE-2027-03-04-2027-03-17",
@@ -2385,7 +2385,7 @@
       "durationSearch": "Dos semanas",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "GIG-AMS-2027-03-11-2027-03-14",
@@ -2416,7 +2416,7 @@
       "durationSearch": "Fin de semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.934Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "SCL-ZRH-2027-03-04-2027-03-11",
@@ -2447,7 +2447,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "GIG-AMS-2027-03-01-2027-03-14",
@@ -2478,7 +2478,7 @@
       "durationSearch": "Dos semanas",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.935Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "SCL-VIE-2027-03-04-2027-03-11",
@@ -2509,7 +2509,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "GRU-CPH-2027-02-19-2027-02-21",
@@ -2540,7 +2540,7 @@
       "durationSearch": "Fin de semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "GRU-CPH-2027-04-19-2027-05-03",
@@ -2571,7 +2571,7 @@
       "durationSearch": "Dos semanas",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.934Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "SCL-HAM-2027-03-04-2027-03-11",
@@ -2602,7 +2602,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "GIG-MAD-2027-03-11-2027-03-24",
@@ -2633,7 +2633,7 @@
       "durationSearch": "Dos semanas",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.935Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GIG-OPO-2027-04-29-2027-05-03",
@@ -2664,7 +2664,7 @@
       "durationSearch": "Fin de semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.935Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GIG-OPO-2027-02-28-2027-03-08",
@@ -2695,7 +2695,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.935Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GRU-ORY-2027-03-06-2027-03-13",
@@ -2726,7 +2726,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "SCL-ATH-2027-03-04-2027-03-17",
@@ -2757,7 +2757,7 @@
       "durationSearch": "Dos semanas",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "GRU-BER-2027-02-25-2027-03-05",
@@ -2788,7 +2788,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GRU-PRG-2027-04-12-2027-04-21",
@@ -2819,7 +2819,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GRU-HAM-2027-04-15-2027-04-21",
@@ -2850,7 +2850,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.934Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GRU-BER-2027-02-18-2027-03-05",
@@ -2881,7 +2881,7 @@
       "durationSearch": "Dos semanas",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.934Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GRU-HAM-2027-04-08-2027-04-21",
@@ -2912,7 +2912,7 @@
       "durationSearch": "Dos semanas",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.934Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GIG-AMS-2027-03-08-2027-03-14",
@@ -2943,7 +2943,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.935Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GRU-CPH-2027-04-12-2027-04-18",
@@ -2974,7 +2974,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GIG-LHR-2027-02-25-2027-02-28",
@@ -3005,7 +3005,7 @@
       "durationSearch": "Fin de semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.934Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GRU-HAM-2027-03-04-2027-03-07",
@@ -3036,7 +3036,7 @@
       "durationSearch": "Fin de semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GRU-VIE-2027-03-04-2027-03-08",
@@ -3067,7 +3067,7 @@
       "durationSearch": "Fin de semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "GRU-VIE-2027-02-28-2027-03-08",
@@ -3098,7 +3098,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GRU-MLA-2027-03-25-2027-04-02",
@@ -3129,7 +3129,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GRU-VIE-2027-02-21-2027-03-08",
@@ -3160,7 +3160,7 @@
       "durationSearch": "Dos semanas",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.934Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GRU-MLA-2027-02-11-2027-02-24",
@@ -3191,7 +3191,7 @@
       "durationSearch": "Dos semanas",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.934Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GRU-PRG-2027-04-12-2027-04-27",
@@ -3222,7 +3222,7 @@
       "durationSearch": "Dos semanas",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.934Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "SCL-MUC-2027-03-04-2027-03-11",
@@ -3253,7 +3253,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "SCL-MUC-2027-03-04-2027-03-17",
@@ -3284,7 +3284,7 @@
       "durationSearch": "Dos semanas",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "GIG-ZRH-2027-03-29-2027-04-04",
@@ -3315,7 +3315,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.935Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GIG-ZRH-2027-03-29-2027-04-13",
@@ -3346,7 +3346,7 @@
       "durationSearch": "Dos semanas",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.935Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GRU-FLR-2027-03-04-2027-03-07",
@@ -3377,7 +3377,7 @@
       "durationSearch": "Fin de semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "GRU-FLR-2027-03-01-2027-03-07",
@@ -3408,7 +3408,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GIG-MXP-2027-02-07-2027-02-15",
@@ -3439,7 +3439,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.935Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GIG-MXP-2027-02-01-2027-02-15",
@@ -3470,7 +3470,7 @@
       "durationSearch": "Dos semanas",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.935Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GIG-FCO-2027-02-21-2027-03-02",
@@ -3501,7 +3501,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.935Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GIG-FCO-2027-02-11-2027-02-26",
@@ -3532,7 +3532,7 @@
       "durationSearch": "Dos semanas",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.935Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GIG-MXP-2027-02-18-2027-02-21",
@@ -3563,7 +3563,7 @@
       "durationSearch": "Fin de semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.935Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GIG-OPO-2027-03-26-2027-04-10",
@@ -3594,7 +3594,7 @@
       "durationSearch": "Dos semanas",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.935Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GRU-DUB-2027-04-26-2027-05-05",
@@ -3625,7 +3625,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GRU-DUB-2027-04-26-2027-05-11",
@@ -3656,7 +3656,7 @@
       "durationSearch": "Dos semanas",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.934Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "SCL-BER-2027-03-04-2027-03-11",
@@ -3687,7 +3687,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "SCL-BER-2027-03-04-2027-03-17",
@@ -3718,7 +3718,7 @@
       "durationSearch": "Dos semanas",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "GIG-CDG-2027-03-11-2027-03-14",
@@ -3749,7 +3749,7 @@
       "durationSearch": "Fin de semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.934Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GIG-CDG-2027-02-19-2027-02-25",
@@ -3780,7 +3780,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.935Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GIG-CDG-2027-03-11-2027-03-24",
@@ -3811,7 +3811,7 @@
       "durationSearch": "Dos semanas",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.935Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GIG-ZRH-2027-03-11-2027-03-15",
@@ -3842,7 +3842,7 @@
       "durationSearch": "Fin de semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.935Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GRU-BER-2027-03-11-2027-03-14",
@@ -3873,7 +3873,7 @@
       "durationSearch": "Fin de semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "GRU-NCE-2027-03-11-2027-03-14",
@@ -3904,7 +3904,7 @@
       "durationSearch": "Fin de semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GIG-FCO-2027-03-05-2027-03-07",
@@ -3935,7 +3935,7 @@
       "durationSearch": "Fin de semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.934Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GRU-ATH-2027-04-08-2027-04-11",
@@ -3966,7 +3966,7 @@
       "durationSearch": "Fin de semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "GRU-ATH-2027-04-30-2027-05-09",
@@ -3997,7 +3997,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GRU-ATH-2027-04-30-2027-05-13",
@@ -4028,7 +4028,7 @@
       "durationSearch": "Dos semanas",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.934Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GIG-MAD-2027-03-05-2027-03-12",
@@ -4059,7 +4059,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.935Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GIG-MAD-2027-03-05-2027-03-07",
@@ -4090,7 +4090,7 @@
       "durationSearch": "Fin de semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.935Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "SCL-AMS-2027-03-15-2027-03-31",
@@ -4121,7 +4121,7 @@
       "durationSearch": "Dos semanas",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "GRU-AMS-2027-04-29-2027-05-03",
@@ -4152,7 +4152,7 @@
       "durationSearch": "Fin de semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "SCL-AMS-2027-03-04-2027-03-11",
@@ -4183,7 +4183,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "GRU-MUC-2027-03-13-2027-03-22",
@@ -4214,7 +4214,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GRU-KEF-2027-04-01-2027-04-07",
@@ -4245,7 +4245,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GRU-KEF-2027-04-01-2027-04-14",
@@ -4276,7 +4276,7 @@
       "durationSearch": "Dos semanas",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.934Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GRU-OSL-2027-02-12-2027-02-25",
@@ -4307,7 +4307,7 @@
       "durationSearch": "Dos semanas",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.934Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GRU-FLR-2027-03-06-2027-03-22",
@@ -4338,7 +4338,7 @@
       "durationSearch": "Dos semanas",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.934Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GRU-ARN-2027-02-18-2027-02-21",
@@ -4369,7 +4369,7 @@
       "durationSearch": "Fin de semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GRU-ARN-2027-02-12-2027-02-21",
@@ -4400,7 +4400,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GRU-ARN-2027-02-12-2027-02-25",
@@ -4431,7 +4431,7 @@
       "durationSearch": "Dos semanas",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.934Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GIG-VIE-2027-03-08-2027-03-14",
@@ -4462,7 +4462,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.935Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "SCL-GRX-2026-12-07-2026-12-14",
@@ -4493,7 +4493,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "GRU-PRG-2027-03-06-2027-03-08",
@@ -4524,7 +4524,7 @@
       "durationSearch": "Fin de semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "GRU-NCE-2027-03-07-2027-03-13",
@@ -4555,7 +4555,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.934Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GRU-NCE-2027-03-07-2027-03-22",
@@ -4586,7 +4586,7 @@
       "durationSearch": "Dos semanas",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.934Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GIG-CPH-2027-04-23-2027-04-26",
@@ -4617,7 +4617,7 @@
       "durationSearch": "Fin de semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.935Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GIG-CPH-2027-03-08-2027-03-14",
@@ -4648,7 +4648,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.935Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GIG-CPH-2027-03-08-2027-03-22",
@@ -4679,7 +4679,7 @@
       "durationSearch": "Dos semanas",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.935Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GRU-OSL-2027-02-18-2027-02-25",
@@ -4710,7 +4710,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GIG-OSL-2027-03-11-2027-03-15",
@@ -4741,7 +4741,7 @@
       "durationSearch": "Fin de semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.935Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GIG-OSL-2027-03-08-2027-03-15",
@@ -4772,7 +4772,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.935Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GIG-OSL-2027-03-08-2027-03-22",
@@ -4803,7 +4803,7 @@
       "durationSearch": "Dos semanas",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.935Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GRU-DUB-2027-03-18-2027-03-22",
@@ -4834,7 +4834,7 @@
       "durationSearch": "Fin de semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "GIG-DUB-2027-03-11-2027-03-14",
@@ -4865,7 +4865,7 @@
       "durationSearch": "Fin de semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.935Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GIG-DUB-2027-03-08-2027-03-16",
@@ -4896,7 +4896,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.935Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GIG-DUB-2027-04-15-2027-04-28",
@@ -4927,7 +4927,7 @@
       "durationSearch": "Dos semanas",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.935Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GRU-MAN-2027-03-11-2027-03-15",
@@ -4958,7 +4958,7 @@
       "durationSearch": "Fin de semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GIG-VCE-2027-03-04-2027-03-08",
@@ -4989,7 +4989,7 @@
       "durationSearch": "Fin de semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.934Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GIG-VCE-2027-04-18-2027-04-26",
@@ -5020,7 +5020,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.935Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GIG-VCE-2027-03-01-2027-03-14",
@@ -5051,7 +5051,7 @@
       "durationSearch": "Dos semanas",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.935Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GIG-MUC-2027-03-19-2027-03-22",
@@ -5082,7 +5082,7 @@
       "durationSearch": "Fin de semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.935Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GIG-MUC-2027-04-26-2027-05-02",
@@ -5113,7 +5113,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.935Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GIG-MUC-2027-03-01-2027-03-14",
@@ -5144,7 +5144,7 @@
       "durationSearch": "Dos semanas",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.935Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GIG-BER-2027-03-11-2027-03-14",
@@ -5175,7 +5175,7 @@
       "durationSearch": "Fin de semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.934Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GIG-BER-2027-03-11-2027-03-18",
@@ -5206,7 +5206,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.935Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GIG-BER-2027-03-11-2027-03-25",
@@ -5237,7 +5237,7 @@
       "durationSearch": "Dos semanas",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.935Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GIG-ATH-2027-04-23-2027-04-26",
@@ -5268,7 +5268,7 @@
       "durationSearch": "Fin de semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.935Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GIG-ATH-2027-04-23-2027-04-29",
@@ -5299,7 +5299,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.935Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GIG-ATH-2027-03-19-2027-04-01",
@@ -5330,7 +5330,7 @@
       "durationSearch": "Dos semanas",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.935Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GIG-PRG-2027-03-08-2027-03-14",
@@ -5361,7 +5361,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.935Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GIG-VLC-2027-03-07-2027-03-14",
@@ -5392,7 +5392,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.935Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GRU-OSL-2027-02-18-2027-02-22",
@@ -5423,7 +5423,7 @@
       "durationSearch": "Fin de semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "SCL-MUC-2027-02-04-2027-02-07",
@@ -5454,7 +5454,7 @@
       "durationSearch": "Fin de semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "SCL-LGW-2027-03-11-2027-03-17",
@@ -5485,7 +5485,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "EZE-MAD-2026-12-13-2026-12-29",
@@ -5516,7 +5516,7 @@
       "durationSearch": "Dos semanas",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.932Z"
+      "foundAt": "2026-12-01T01:38:09.462Z"
     },
     {
       "key": "SCL-LGW-2027-03-27-2027-04-12",
@@ -5547,7 +5547,7 @@
       "durationSearch": "Dos semanas",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "SCL-MXP-2027-04-22-2027-04-26",
@@ -5578,7 +5578,7 @@
       "durationSearch": "Fin de semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "GIG-MAN-2027-02-25-2027-03-03",
@@ -5609,7 +5609,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.935Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "SCL-LIS-2027-02-05-2027-02-07",
@@ -5640,7 +5640,7 @@
       "durationSearch": "Fin de semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.932Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "GIG-SVQ-2027-02-19-2027-02-25",
@@ -5671,7 +5671,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.935Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "SCL-LGW-2027-04-22-2027-04-26",
@@ -5702,7 +5702,7 @@
       "durationSearch": "Fin de semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "EZE-BCN-2026-12-14-2026-12-30",
@@ -5733,7 +5733,7 @@
       "durationSearch": "Dos semanas",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.932Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "SCL-FCO-2027-04-15-2027-04-29",
@@ -5795,7 +5795,7 @@
       "durationSearch": "Fin de semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "SCL-ZRH-2027-03-11-2027-03-15",
@@ -5826,7 +5826,7 @@
       "durationSearch": "Fin de semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "GIG-NCE-2027-03-05-2027-03-08",
@@ -5857,7 +5857,7 @@
       "durationSearch": "Fin de semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.935Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GIG-NCE-2027-03-05-2027-03-11",
@@ -5888,7 +5888,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.935Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "GIG-NCE-2027-03-05-2027-03-18",
@@ -5919,7 +5919,7 @@
       "durationSearch": "Dos semanas",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.935Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "SCL-MAN-2027-03-18-2027-03-31",
@@ -5950,7 +5950,7 @@
       "durationSearch": "Dos semanas",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "SCL-ORY-2027-04-15-2027-04-29",
@@ -6012,7 +6012,7 @@
       "durationSearch": "Fin de semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "SCL-NCE-2027-03-11-2027-03-15",
@@ -6043,7 +6043,7 @@
       "durationSearch": "Fin de semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "SCL-DUB-2027-03-27-2027-04-12",
@@ -6074,7 +6074,7 @@
       "durationSearch": "Dos semanas",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "SCL-OPO-2027-04-29-2027-05-03",
@@ -6105,7 +6105,7 @@
       "durationSearch": "Fin de semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "SCL-HAM-2027-01-28-2027-02-01",
@@ -6136,7 +6136,7 @@
       "durationSearch": "Fin de semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "SCL-DUB-2027-03-27-2027-04-05",
@@ -6167,7 +6167,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "GRU-KEF-2027-04-08-2027-04-12",
@@ -6198,7 +6198,7 @@
       "durationSearch": "Fin de semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "SCL-VCE-2027-03-12-2027-03-15",
@@ -6229,7 +6229,7 @@
       "durationSearch": "Fin de semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "SCL-VIE-2027-01-28-2027-02-01",
@@ -6260,7 +6260,7 @@
       "durationSearch": "Fin de semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "GRU-BOD-2027-01-28-2027-02-05",
@@ -6291,7 +6291,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "SCL-MAN-2027-03-04-2027-03-08",
@@ -6322,7 +6322,7 @@
       "durationSearch": "Fin de semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "GRU-KRK-2027-04-18-2027-05-01",
@@ -6353,7 +6353,7 @@
       "durationSearch": "Dos semanas",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.934Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     },
     {
       "key": "SCL-MLA-2027-04-22-2027-04-26",
@@ -6384,7 +6384,7 @@
       "durationSearch": "Fin de semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "SCL-MLA-2027-04-24-2027-05-03",
@@ -6415,7 +6415,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "EZE-LIN-2027-02-21-2027-03-08",
@@ -6446,7 +6446,7 @@
       "durationSearch": "Dos semanas",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.932Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "EZE-LIS-2027-03-08-2027-03-21",
@@ -6477,7 +6477,7 @@
       "durationSearch": "Dos semanas",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.932Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "GRU-MLA-2027-02-11-2027-02-15",
@@ -6508,7 +6508,7 @@
       "durationSearch": "Fin de semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "SCL-EDI-2027-03-27-2027-04-05",
@@ -6539,7 +6539,7 @@
       "durationSearch": "Una semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "SCL-DUB-2027-01-21-2027-01-24",
@@ -6570,7 +6570,7 @@
       "durationSearch": "Fin de semana",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.933Z"
+      "foundAt": "2026-12-01T01:38:09.463Z"
     },
     {
       "key": "GRU-HEL-2027-04-01-2027-04-14",
@@ -6601,7 +6601,7 @@
       "durationSearch": "Dos semanas",
       "radarType": "flexible",
       "foundToday": true,
-      "foundAt": "2026-12-01T00:43:51.934Z"
+      "foundAt": "2026-12-01T01:38:09.464Z"
     }
   ],
   "alerted": {
@@ -6964,17 +6964,23 @@
       "sentAt": "2026-12-01T00:44:04.281Z",
       "origin": "SCL",
       "destination": "MAD"
+    },
+    "SCL-MAD-2027-03-15-2027-03-28": {
+      "price": 657,
+      "sentAt": "2026-12-01T01:38:14.171Z",
+      "origin": "SCL",
+      "destination": "MAD"
     }
   },
   "durationCursor": 0,
-  "lastRun": "2026-12-01T00:44:03.204Z",
+  "lastRun": "2026-12-01T01:38:13.366Z",
   "lastErrors": [
     "EZE · Fin de semana: Empty results for departure_id: \"EZE\" and arrival_area_id: \"/m/02j9z\".",
-    "FUTURO EZE · 2028-11-06: Empty results for departure_id: \"EZE\" and arrival_area_id: \"/m/02j9z\".",
-    "FUTURO AEP · 2028-11-06: Empty results for departure_id: \"AEP\" and arrival_area_id: \"/m/02j9z\"."
+    "FUTURO SCL · 2028-11-06: Empty results for departure_id: \"SCL\" and arrival_area_id: \"/m/02j9z\".",
+    "FUTURO GRU · 2028-11-06: Empty results for departure_id: \"GRU\" and arrival_area_id: \"/m/02j9z\"."
   ],
   "futureRadar": {
     "cursor": "2028-11-06",
-    "originIndex": 192
+    "originIndex": 194
   }
 }
