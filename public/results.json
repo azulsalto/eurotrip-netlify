@@ -432,7 +432,7 @@
     }
   },
   "durationCursor": 0,
-  "lastRun": "2026-12-16T05:48:04.339Z",
+  "lastRun": "2026-12-16T20:38:19.128Z",
   "lastErrors": [
     "EZE · Fin de semana: SerpApi HTTP 429",
     "EZE · Una semana: SerpApi HTTP 429",
@@ -449,11 +449,11 @@
     "GIG · Fin de semana: SerpApi HTTP 429",
     "GIG · Una semana: SerpApi HTTP 429",
     "GIG · Dos semanas: SerpApi HTTP 429",
-    "FUTURO SCL · 2028-01-11: SerpApi HTTP 429",
-    "FUTURO GRU · 2028-01-11: SerpApi HTTP 429"
+    "FUTURO GIG · 2028-01-11: SerpApi HTTP 429",
+    "FUTURO EZE · 2028-02-10: SerpApi HTTP 429"
   ],
   "futureRadar": {
-    "cursor": "2028-01-11",
-    "originIndex": 234
+    "cursor": "2028-02-10",
+    "originIndex": 236
   }
 }
